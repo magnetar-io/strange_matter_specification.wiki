@@ -3,12 +3,15 @@ Welcome to the strange_matter_specification wiki!
 ### Key Technology Decisions
 
 [x] All items are components; Those include Data, Relationship and Collection Components  
-[x] Components should have a header and a seperate payload  
+[x] Components should have a header and a separate payload  
 [x] JSON Schema should be used as a starting point to define components  
-[x] A starndard location component is a nessesity and the basis of design is a Column Oriented Tranformation Matrix  
-[x] A standard approach to units is nessesary  
-[]  The priamry examples of storage should be in  
+[x] A standard location component is a necessity and the basis of design is a Column Oriented Transformation Matrix  
+[x] A standard approach to units is necessary
+[x] A Standard ID component for Strange Matter is required to allow payload independent identification and user data to be added
+[x} There is a strong case to place a classification value on all components
+[x] The standard PBR Format should be MaterialX to ensure interop and reuse in GLTF and USD Efforts.
+[]  The primary examples of storage should be in  
 - [] SQLite  
-- [] Parquet  
+- [] Parquet  - Is Parquet's GIS extension used and useful as a reference  https://geoparquet.org/?
 
 
