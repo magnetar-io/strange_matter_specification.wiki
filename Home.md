@@ -6,7 +6,7 @@ Welcome to the strange_matter_specification wiki!
 [x] Components should have a header and a separate payload  
 [x] JSON Schema should be used as a starting point to define components  
 [x] A standard location component is a necessity and the basis of design is a Column Oriented Transformation Matrix  
-[x] A standard approach to units is necessary
+[x] A standard approach to units is necessary  
 [x] A Standard ID component for Strange Matter is required to allow payload independent identification and user data to be added
 [x} There is a strong case to place a classification value on all components  
 [x] The standard PBR Format should be MaterialX to ensure interop and reuse in GLTF and USD Efforts.
