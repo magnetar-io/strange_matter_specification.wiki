@@ -15,4 +15,6 @@ Welcome to the strange_matter_specification wiki!
 - [] SQLite  
 - [] Parquet  - Is Parquet's GIS extension used and useful as a reference  https://geoparquet.org/?
 
+[] Given the number of component definitions, do we need to look for columnar-oriented formats as opposed to row-oriented formats for on-disk representations? 
+
 
