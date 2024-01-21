@@ -3,7 +3,7 @@ Welcome to the strange_matter_specification wiki!
 ### Things to do
 
 [ ] Archetypes as predefined collections of components (GS)<br> 
-[ ] Should instance data be assembled via relationship or scene graph-like assembly that nods towards USD, but differs in crucial ways around id and static typing of components? (BSI)<br> 
+[ ] Should instance data be assembled via relationship or scene graph-like assembly that nods towards USD, but differs in crucial ways around id and static typing of components? (BSI, Other)<br> 
 [ ] Geometry Needs (Various Vendors)<br> 
 [ ] USD Coordination<br> 
 
