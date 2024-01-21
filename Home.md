@@ -3,7 +3,8 @@ Welcome to the strange_matter_specification wiki!
 ### Things to do
 [ ] Define property and definition services to host items that can be assembled as components, these services will want to serve both properties and components definitions where the definitions can be standard or dynamically defined based on the standard properties<br>
 [ ] Flush out and illustrate Archetypes as predefined collections of components (GS)<br> 
-[ ] Should instance data be assembled via relationship or scene graph-like assembly that nods towards USD, but differs in crucial ways around id and static typing of components? (BSI, Other)<br> 
+[ ] Should instance data be assembled via relationship or scene graph-like assembly that nods towards USD, but differs in crucial ways around id and static typing of components? (BSI, Other)<br>
+[ ] Should Typical components "default" to be expressed in the instance, and then be overridden by instance versions of the same components, or should each component that is "typical" be discreetly referenced?  When sharing data, how does one selectively share the components that they wish to vs having to share all types and all components<br>
 [ ] Geometry Needs (Various Vendors)<br> 
 [ ] USD Coordination (TBD) <br> 
 
