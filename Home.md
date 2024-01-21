@@ -1,11 +1,11 @@
 Welcome to the strange_matter_specification wiki!
 
 ### Things to do
-
-[ ] Archetypes as predefined collections of components (GS)<br> 
+[ ] Define property and definition services to host items that can be assembled as components, these services will want to serve both properties and components definitions where the definitions can be standard or dynamically defined based on the standard properties<br>
+[ ] Flush out and illustrate Archetypes as predefined collections of components (GS)<br> 
 [ ] Should instance data be assembled via relationship or scene graph-like assembly that nods towards USD, but differs in crucial ways around id and static typing of components? (BSI, Other)<br> 
 [ ] Geometry Needs (Various Vendors)<br> 
-[ ] USD Coordination<br> 
+[ ] USD Coordination (TBD) <br> 
 
 
 ### Key Technology Decisions 
